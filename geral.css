@@ -8,7 +8,7 @@
 
 /* reset e estrutura geral */
 * {
-    margin: 0;''
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
@@ -166,9 +166,3 @@ main {
     color: var(--papel-envelhecido);
     margin-left: auto;
 }
-
-/* .mapa-dos-assentos{
-
-    border: 2px, solid, blue
-    ;
-} */
