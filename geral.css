@@ -1,0 +1,169 @@
+:root {
+    --papel-envelhecido: #F4EFE3;
+    --preto-carvao: #1A1A1A;
+    --cinza-pelicula: #8C8C84;
+    --vermelho-veludo: #873330;
+    --vermelho-hover: #692523;
+}
+
+/* reset e estrutura geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--papel-envelhecido);
+    background-image: radial-gradient(rgba(26, 26, 26, 0.06) 1px, transparent 0);
+    background-size: 16px 16px;
+    color: var(--preto-carvao);
+    font-family: 'Lora', Georgia, serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* header e navebar */
+header {
+    background-color: var(--preto-carvao);
+    color: var(--papel-envelhecido);
+    border-bottom: 2px solid var(--cinza-pelicula);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px 24px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.05rem;
+    text-decoration: none;
+    color: var(--papel-envelhecido);
+    transition: color 0.25s ease;
+}
+
+.navbar a:hover {
+    color: var(--cinza-pelicula);
+}
+
+/* logo central */
+.navbar .logo {
+    font-family: 'Anton', sans-serif;
+    font-size: 1.9rem;
+    font-weight: 400;
+    letter-spacing: 4px;
+    color: var(--papel-envelhecido);
+    text-transform: uppercase;
+    padding: 4px 16px;
+    border: 1px solid var(--cinza-pelicula);
+}
+
+/* campo de pesquisa */
+.pesquisa {
+    background-color: var(--papel-envelhecido);
+    color: var(--preto-carvao);
+    border: 1px solid var(--cinza-pelicula);
+    padding: 8px 12px;
+    font-family: 'Lora', serif;
+    font-size: 0.9rem;
+    width: 190px;
+    outline: none;
+}
+
+.pesquisa::placeholder {
+    color: var(--cinza-pelicula);
+}
+
+.pesquisa:focus {
+    border-color: var(--vermelho-veludo);
+}
+
+/* botao vermelho */
+.navbar .botao {
+    background-color: var(--vermelho-veludo);
+    color: var(--papel-envelhecido);
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-size: 0.95rem;
+    padding: 8px 18px;
+    display: inline-block;
+    transition: background-color 0.25s ease;
+}
+
+.navbar .botao:hover {
+    background-color: var(--vermelho-hover);
+    color: var(--papel-envelhecido);
+}
+
+/* cartela de ofertas */
+.ofertas {
+    background-color: var(--preto-carvao);
+    color: var(--papel-envelhecido);
+    border-top: 1px solid var(--cinza-pelicula);
+    padding: 8px 16px;
+    text-align: center;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/* main */
+main {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+/* footer */
+.rodape {
+    background-color: var(--preto-carvao);
+    color: var(--papel-envelhecido);
+    border-top: 2px solid var(--cinza-pelicula);
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+}
+
+.rodape a {
+    color: var(--papel-envelhecido);
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.25s ease;
+}
+
+.rodape a:hover {
+    color: var(--cinza-pelicula);
+}
+
+.rodape span {
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 4px;
+    padding: 4px 14px;
+    border: 1px solid var(--papel-envelhecido);
+    color: var(--papel-envelhecido);
+    margin-left: auto;
+}
+
