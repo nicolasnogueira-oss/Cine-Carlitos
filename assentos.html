@@ -13,6 +13,7 @@
            <li><a href="filmes.html">Filmes</a></li>
            <li><a href="snackbar.html">Snack Bar</a></li>
            <li><a class="logo" href="index.html"><img class="logo-icone" src="filmes.png/logo-cine-carlitos.png" alt=""><span class="logo-texto">Cine<br>Carlitos<small class="desde">Desde 1914</small></span></a></li>
+           <li><input class="pesquisa" type="search" placeholder="Buscar"></li>
            <li><a class="botao" href="login.html">Entrar</a></li>
           
         </ul>
@@ -26,40 +27,40 @@
     <section class="resumo">
       <p><strong>Filme:</strong> <span id="resumo-filme">Nenhum filme escolhido</span></p>
       <p><strong>Sede:</strong> <span id="resumo-sede">Cine Carlitos Centro</span></p>
-      <p><strong>Data:</strong> 06/12/2026</p>
-      <p><strong>Horário:</strong> 19:00</p>
-      <p><strong>Sala:</strong> Sala 1</p>
+      <p><strong>Data:</strong> <span id="resumo-data"></span></p>
+      <p><strong>Horário:</strong> <span id="resumo-horario"></span></p>
+      <p><strong>Sala:</strong> <span id="resumo-sala"></span></p>
     </section>
 
-    <!-- area-compra: mapa de assentos de um lado e o carrinho do outro -->
+    
     <div class="area-compra">
       <div class="area-assentos">
     <div class="tela">TELA</div>
 
     <div class="mapa-dos-assentos">
       <div class="fileira"><span class="letra">A</span>
-        <button class="assento livre" type="button" onclick="escolher(this, 'A1')">1</button><button class="assento livre" type="button" onclick="escolher(this, 'A2')">2</button><button class="assento livre" type="button" onclick="escolher(this, 'A3')">3</button><button class="assento livre" type="button" onclick="escolher(this, 'A4')">4</button><button class="assento livre" type="button" onclick="escolher(this, 'A5')">5</button><button class="assento livre" type="button" onclick="escolher(this, 'A6')">6</button><span class="corredor"></span><button class="assento livre" type="button" onclick="escolher(this, 'A7')">7</button><button class="assento livre" type="button" onclick="escolher(this, 'A8')">8</button><button class="assento livre" type="button" onclick="escolher(this, 'A9')">9</button><button class="assento livre" type="button" onclick="escolher(this, 'A10')">10</button><button class="assento livre" type="button" onclick="escolher(this, 'A11')">11</button><button class="assento livre" type="button" onclick="escolher(this, 'A12')">12</button>
+        <button class="assento livre" type="button">1</button><button class="assento livre" type="button">2</button><button class="assento livre" type="button">3</button><button class="assento livre" type="button">4</button><button class="assento livre" type="button">5</button><button class="assento livre" type="button">6</button><span class="corredor"></span><button class="assento livre" type="button">7</button><button class="assento livre" type="button">8</button><button class="assento livre" type="button">9</button><button class="assento livre" type="button">10</button><button class="assento livre" type="button">11</button><button class="assento livre" type="button">12</button>
       </div>
       <div class="fileira"><span class="letra">B</span>
-        <button class="assento livre" type="button" onclick="escolher(this, 'B1')">1</button><button class="assento livre" type="button" onclick="escolher(this, 'B2')">2</button><button class="assento ocupado" type="button" disabled>3</button><button class="assento ocupado" type="button" disabled>4</button><button class="assento livre" type="button" onclick="escolher(this, 'B5')">5</button><button class="assento livre" type="button" onclick="escolher(this, 'B6')">6</button><span class="corredor"></span><button class="assento livre" type="button" onclick="escolher(this, 'B7')">7</button><button class="assento livre" type="button" onclick="escolher(this, 'B8')">8</button><button class="assento livre" type="button" onclick="escolher(this, 'B9')">9</button><button class="assento livre" type="button" onclick="escolher(this, 'B10')">10</button><button class="assento livre" type="button" onclick="escolher(this, 'B11')">11</button><button class="assento livre" type="button" onclick="escolher(this, 'B12')">12</button>
+        <button class="assento livre" type="button">1</button><button class="assento livre" type="button">2</button><button class="assento ocupado" type="button" disabled>3</button><button class="assento ocupado" type="button" disabled>4</button><button class="assento livre" type="button">5</button><button class="assento livre" type="button">6</button><span class="corredor"></span><button class="assento livre" type="button">7</button><button class="assento livre" type="button">8</button><button class="assento livre" type="button">9</button><button class="assento livre" type="button">10</button><button class="assento livre" type="button">11</button><button class="assento livre" type="button">12</button>
       </div>
       <div class="fileira"><span class="letra">C</span>
-        <button class="assento livre" type="button" onclick="escolher(this, 'C1')">1</button><button class="assento livre" type="button" onclick="escolher(this, 'C2')">2</button><button class="assento livre" type="button" onclick="escolher(this, 'C3')">3</button><button class="assento livre" type="button" onclick="escolher(this, 'C4')">4</button><button class="assento livre" type="button" onclick="escolher(this, 'C5')">5</button><button class="assento livre" type="button" onclick="escolher(this, 'C6')">6</button><span class="corredor"></span><button class="assento livre" type="button" onclick="escolher(this, 'C7')">7</button><button class="assento livre" type="button" onclick="escolher(this, 'C8')">8</button><button class="assento livre" type="button" onclick="escolher(this, 'C9')">9</button><button class="assento livre" type="button" onclick="escolher(this, 'C10')">10</button><button class="assento livre" type="button" onclick="escolher(this, 'C11')">11</button><button class="assento livre" type="button" onclick="escolher(this, 'C12')">12</button>
+        <button class="assento livre" type="button">1</button><button class="assento livre" type="button">2</button><button class="assento livre" type="button">3</button><button class="assento livre" type="button">4</button><button class="assento livre" type="button">5</button><button class="assento livre" type="button">6</button><span class="corredor"></span><button class="assento livre" type="button">7</button><button class="assento livre" type="button">8</button><button class="assento livre" type="button">9</button><button class="assento livre" type="button">10</button><button class="assento livre" type="button">11</button><button class="assento livre" type="button">12</button>
       </div>
       <div class="fileira"><span class="letra">D</span>
-        <button class="assento livre" type="button" onclick="escolher(this, 'D1')">1</button><button class="assento livre" type="button" onclick="escolher(this, 'D2')">2</button><button class="assento livre" type="button" onclick="escolher(this, 'D3')">3</button><button class="assento livre" type="button" onclick="escolher(this, 'D4')">4</button><button class="assento livre" type="button" onclick="escolher(this, 'D5')">5</button><button class="assento livre" type="button" onclick="escolher(this, 'D6')">6</button><span class="corredor"></span><button class="assento ocupado" type="button" disabled>7</button><button class="assento livre" type="button" onclick="escolher(this, 'D8')">8</button><button class="assento livre" type="button" onclick="escolher(this, 'D9')">9</button><button class="assento livre" type="button" onclick="escolher(this, 'D10')">10</button><button class="assento livre" type="button" onclick="escolher(this, 'D11')">11</button><button class="assento livre" type="button" onclick="escolher(this, 'D12')">12</button>
+        <button class="assento livre" type="button">1</button><button class="assento livre" type="button">2</button><button class="assento livre" type="button">3</button><button class="assento livre" type="button">4</button><button class="assento livre" type="button">5</button><button class="assento livre" type="button">6</button><span class="corredor"></span><button class="assento ocupado" type="button" disabled>7</button><button class="assento livre" type="button">8</button><button class="assento livre" type="button">9</button><button class="assento livre" type="button">10</button><button class="assento livre" type="button">11</button><button class="assento livre" type="button">12</button>
       </div>
       <div class="fileira"><span class="letra">E</span>
-        <button class="assento livre" type="button" onclick="escolher(this, 'E1')">1</button><button class="assento livre" type="button" onclick="escolher(this, 'E2')">2</button><button class="assento livre" type="button" onclick="escolher(this, 'E3')">3</button><button class="assento livre" type="button" onclick="escolher(this, 'E4')">4</button><button class="assento livre" type="button" onclick="escolher(this, 'E5')">5</button><button class="assento livre" type="button" onclick="escolher(this, 'E6')">6</button><span class="corredor"></span><button class="assento livre" type="button" onclick="escolher(this, 'E7')">7</button><button class="assento livre" type="button" onclick="escolher(this, 'E8')">8</button><button class="assento livre" type="button" onclick="escolher(this, 'E9')">9</button><button class="assento livre" type="button" onclick="escolher(this, 'E10')">10</button><button class="assento livre" type="button" onclick="escolher(this, 'E11')">11</button><button class="assento livre" type="button" onclick="escolher(this, 'E12')">12</button>
+        <button class="assento livre" type="button">1</button><button class="assento livre" type="button">2</button><button class="assento livre" type="button">3</button><button class="assento livre" type="button">4</button><button class="assento livre" type="button">5</button><button class="assento livre" type="button">6</button><span class="corredor"></span><button class="assento livre" type="button">7</button><button class="assento livre" type="button">8</button><button class="assento livre" type="button">9</button><button class="assento livre" type="button">10</button><button class="assento livre" type="button">11</button><button class="assento livre" type="button">12</button>
       </div>
       <div class="fileira"><span class="letra">F</span>
-        <button class="assento livre" type="button" onclick="escolher(this, 'F1')">1</button><button class="assento ocupado" type="button" disabled>2</button><button class="assento livre" type="button" onclick="escolher(this, 'F3')">3</button><button class="assento livre" type="button" onclick="escolher(this, 'F4')">4</button><button class="assento livre" type="button" onclick="escolher(this, 'F5')">5</button><button class="assento livre" type="button" onclick="escolher(this, 'F6')">6</button><span class="corredor"></span><button class="assento livre" type="button" onclick="escolher(this, 'F7')">7</button><button class="assento livre" type="button" onclick="escolher(this, 'F8')">8</button><button class="assento livre" type="button" onclick="escolher(this, 'F9')">9</button><button class="assento livre" type="button" onclick="escolher(this, 'F10')">10</button><button class="assento livre" type="button" onclick="escolher(this, 'F11')">11</button><button class="assento livre" type="button" onclick="escolher(this, 'F12')">12</button>
+        <button class="assento livre" type="button">1</button><button class="assento ocupado" type="button" disabled>2</button><button class="assento livre" type="button">3</button><button class="assento livre" type="button">4</button><button class="assento livre" type="button">5</button><button class="assento livre" type="button">6</button><span class="corredor"></span><button class="assento livre" type="button">7</button><button class="assento livre" type="button">8</button><button class="assento livre" type="button">9</button><button class="assento livre" type="button">10</button><button class="assento livre" type="button">11</button><button class="assento livre" type="button">12</button>
       </div>
       <div class="fileira"><span class="letra">G</span>
-        <button class="assento livre" type="button" onclick="escolher(this, 'G1')">1</button><button class="assento livre" type="button" onclick="escolher(this, 'G2')">2</button><button class="assento livre" type="button" onclick="escolher(this, 'G3')">3</button><button class="assento livre" type="button" onclick="escolher(this, 'G4')">4</button><button class="assento livre" type="button" onclick="escolher(this, 'G5')">5</button><button class="assento livre" type="button" onclick="escolher(this, 'G6')">6</button><span class="corredor"></span><button class="assento livre" type="button" onclick="escolher(this, 'G7')">7</button><button class="assento livre" type="button" onclick="escolher(this, 'G8')">8</button><button class="assento livre" type="button" onclick="escolher(this, 'G9')">9</button><button class="assento livre" type="button" onclick="escolher(this, 'G10')">10</button><button class="assento livre" type="button" onclick="escolher(this, 'G11')">11</button><button class="assento livre" type="button" onclick="escolher(this, 'G12')">12</button>
+        <button class="assento livre" type="button">1</button><button class="assento livre" type="button">2</button><button class="assento livre" type="button">3</button><button class="assento livre" type="button">4</button><button class="assento livre" type="button">5</button><button class="assento livre" type="button">6</button><span class="corredor"></span><button class="assento livre" type="button">7</button><button class="assento livre" type="button">8</button><button class="assento livre" type="button">9</button><button class="assento livre" type="button">10</button><button class="assento livre" type="button">11</button><button class="assento livre" type="button">12</button>
       </div>
       <div class="fileira"><span class="letra">H</span>
-        <button class="assento livre" type="button" onclick="escolher(this, 'H1')">1</button><button class="assento livre" type="button" onclick="escolher(this, 'H2')">2</button><button class="assento livre" type="button" onclick="escolher(this, 'H3')">3</button><button class="assento livre" type="button" onclick="escolher(this, 'H4')">4</button><button class="assento livre" type="button" onclick="escolher(this, 'H5')">5</button><button class="assento livre" type="button" onclick="escolher(this, 'H6')">6</button><span class="corredor"></span><button class="assento livre" type="button" onclick="escolher(this, 'H7')">7</button><button class="assento livre" type="button" onclick="escolher(this, 'H8')">8</button><button class="assento livre" type="button" onclick="escolher(this, 'H9')">9</button><button class="assento livre" type="button" onclick="escolher(this, 'H10')">10</button><button class="assento livre" type="button" onclick="escolher(this, 'H11')">11</button><button class="assento livre" type="button" onclick="escolher(this, 'H12')">12</button>
+        <button class="assento livre" type="button">1</button><button class="assento livre" type="button">2</button><button class="assento livre" type="button">3</button><button class="assento livre" type="button">4</button><button class="assento livre" type="button">5</button><button class="assento livre" type="button">6</button><span class="corredor"></span><button class="assento livre" type="button">7</button><button class="assento livre" type="button">8</button><button class="assento livre" type="button">9</button><button class="assento livre" type="button">10</button><button class="assento livre" type="button">11</button><button class="assento livre" type="button">12</button>
       </div>
     </div>
 
@@ -71,38 +72,33 @@
 
       </div>
 
-      <!-- carrinho: os ingressos entram na lista pelo assentos.js -->
+       <!-- carrinhoa é preenchido pelo assentos.js  -->
       <aside class="carrinho">
-        <h2>Seus ingressos</h2>
+      <h2>Seus ingressos</h2>
+      <p class="carrinho-vazio" id="carrinho-vazio">Clique em um assento livre para adicionar o ingresso.</p>
+      <ul id="lista-ingressos"></ul>
 
-        <label for="tipo">Tipo do ingresso:</label>
-        <select id="tipo">
-          <option value="Inteira">Inteira - R$ 40</option>
-          <option value="Meia">Meia - R$ 20</option>
-        </select>
-        <p>Escolha o tipo e clique em um assento.</p>
+      <div class="ingresso">
+        <p>Assentos: <span id="assentos-escolhidos">nenhum</span></p>
+        <p>Total: <span id="total">R$ 0,00</span></p>
+      </div>
 
-        <ul id="lista-ingressos"></ul>
-
-        <div class="ingresso">
-          <p>Total: <span id="total">R$ 0</span></p>
-        </div>
-
-        <p>Os alimentos do Snack Bar são comprados na hora da sessão, no próprio cinema.</p>
+      <p class="aviso-snack">Inteira: R$ 40,00 &middot; Meia: R$ 20,00<br>
+      Os alimentos do Snack Bar são comprados na hora da sessão, no próprio cinema.</p>
       </aside>
     </div>
 
     <div class="acoes">
       <a href="filmes.html">Voltar</a>
-      <button class="botao" type="button" onclick="continuar()">Continuar</button>
+      <button class="botao" type="button" id="continuar">Continuar</button>
     </div>
 
   </main>
 
   <footer class="rodape">
     <a href="#">Links rápidos</a> |
-    <a href="tel:84996335127">Contato</a> |
-    <a href="https://www.instagram.com/cine_carlitos/" target="_blank">Redes sociais</a> |
+    <a href="#">Contato</a> |
+    <a href="#">Redes sociais</a> |
     <span>F I M</span>
   </footer>
 
