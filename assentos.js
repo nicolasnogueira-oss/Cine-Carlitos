@@ -1,5 +1,4 @@
 // Página de assentos
-// Página de assentos
 
 let total = 0;
 
