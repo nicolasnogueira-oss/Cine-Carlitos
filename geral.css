@@ -94,26 +94,6 @@ header {
     -webkit-text-stroke: 0;
 }
 
-/* campo de pesquisa */
-.pesquisa {
-    background-color: var(--papel-envelhecido);
-    color: var(--preto-carvao);
-    border: 1px solid var(--cinza-pelicula);
-    padding: 8px 12px;
-    font-family: 'Lora', serif;
-    font-size: 0.9rem;
-    width: 190px;
-    outline: none;
-}
-
-.pesquisa::placeholder {
-    color: var(--cinza-pelicula);
-}
-
-.pesquisa:focus {
-    border-color: var(--vermelho-veludo);
-}
-
 /* botao vermelho */
 .navbar .botao {
     background-color: var(--vermelho-veludo);
@@ -739,6 +719,47 @@ tbody td:last-child {
 
 .acoes .botao:hover {
     background-color: var(--vermelho-hover);
+}
+
+/* mapa de assentos + carrinho lado a lado */
+.area-compra {
+    display: flex;
+    gap: 30px;
+}
+
+.area-assentos {
+    flex: 1;
+}
+
+.carrinho {
+    width: 280px;
+    border: 1px solid var(--cinza-pelicula);
+    padding: 20px;
+}
+
+.carrinho select {
+    width: 100%;
+    margin: 8px 0;
+}
+
+#lista-ingressos li {
+    padding: 6px 0;
+}
+
+.acoes button.botao {
+    border: none;
+    cursor: pointer;
+}
+
+/* "Não tem conta? Cadastre-se aqui" do login */
+.botao-cadastro {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.botao-cadastro a {
+    color: var(--vermelho-veludo);
+    font-weight: bold;
 }
 
 @media (max-width: 768px) {

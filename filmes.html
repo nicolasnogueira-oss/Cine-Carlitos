@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cine Carlitos</title>
     <link rel="stylesheet" href="geral.css">
-    <link rel="stylesheet" href="">
 </head>
 <body>
   <header>
@@ -14,7 +13,6 @@
            <li><a href="filmes.html">Filmes</a></li>
            <li><a href="snackbar.html">Snack Bar</a></li>
            <li><a class="logo" href="index.html"><img class="logo-icone" src="filmes.png/logo-cine-carlitos.png" alt=""><span class="logo-texto">Cine<br>Carlitos<small class="desde">Desde 1914</small></span></a></li>
-           <li><input class="pesquisa" type="search" placeholder="Buscar"></li>
            <li><a class="botao" href="login.html">Entrar</a></li>
            
         
@@ -31,42 +29,42 @@
             <img class="cartaz" src="filmes.png/poster5_zona-estranha.png" alt="Cartaz de Zona Estranha">
             <h3>Zona Estranha (ação e comédia)</h3>
             <p class="sinopse">Ninguém repara neles: dois agentes de terno preto cuidam, em segredo, de tudo o que a cidade prefere não ver. Quando criaturas misteriosas começam a invadir bairros inteiros durante a noite, a dupla tem 48 horas para encontrar a origem do problema, sem chamar atenção e sem perder o humor. Entre perseguições e confusões, eles descobrem que o caso é mais pessoal do que parecia. Terno escuro, missão escura.</p>
-            <a class="botao" href="assentos.html">Ver horários</a>
+            <a class="botao" href="assentos.html" onclick="escolherFilme('Zona Estranha')">Ver horários</a>
         </article>
 
         <article class="cartao-filme">
             <img class="cartaz" src="filmes.png/poster4_ordem-estelar.png" alt="Cartaz de Ordem Estelar">
             <h3>Ordem Estelar (ficção científica)</h3>
             <p class="sinopse">Em uma galáxia distante, a Ordem Estelar é a última esperança de paz entre os planetas. Dois jovens pilotos recrutados de última hora descobrem que um cristal capaz de alimentar toda uma civilização foi roubado e levado para as bordas do universo. Sem experiência e com pouco tempo, eles cruzam asteroides, enganam patrulhas inimigas e aprendem que a amizade é a arma mais forte da missão. O destino do universo está em suas mãos.</p>
-            <a class="botao" href="assentos.html">Ver horários</a>
+            <a class="botao" href="assentos.html" onclick="escolherFilme('Ordem Estelar')">Ver horários</a>
         </article>
         <h2>Filmes classicos</h2>
         <article class="cartao-filme">
             <img class="cartaz" src="filmes.png/branquelas.png" alt="Cartaz de As Branquelas">
             <h3>As Branquelas (2004, comédia)</h3>
             <p class="sinopse">Os irmãos Kevin e Marcus Copeland, agentes do FBI, falham em uma missão e são colocados para proteger duas herdeiras ricas, que correm risco de sequestro durante um fim de semana nos Hamptons. Quando o plano dá errado, a única saída é se disfarçar de socialites. A dupla precisa convencer todo mundo, e mudar seu jeito de ser, enquanto tenta descobrir quem está por trás da ameaça.</p>
-            <a class="botao" href="assentos.html">Ver horários</a>
+            <a class="botao" href="assentos.html" onclick="escolherFilme('As Branquelas')">Ver horários</a>
         </article>
 
         <article class="cartao-filme">
             <img class="cartaz" src="filmes.png/cidade.png" alt="Cartaz de Cidade de Deus">
             <h3>Cidade de Deus (2002, drama)</h3>
             <p class="sinopse">Narrada por Buscapé, um jovem que sonha em ser fotógrafo, a história acompanha o crescimento de uma comunidade do Rio de Janeiro entre os anos 60 e 80. Enquanto ele tenta fugir do destino de quem cresce ali, vê o crime se organizar e a violência crescer, com a ascensão do traficante Zé Pequeno e uma guerra que envolve a vida de toda a favela. É um retrato duro sobre escolhas, desigualdade e sobrevivência.</p>
-            <a class="botao" href="assentos.html">Ver horários</a>
+            <a class="botao" href="assentos.html" onclick="escolherFilme('Cidade de Deus')">Ver horários</a>
         </article>
 
         <article class="cartao-filme">
             <img class="cartaz" src="filmes.png/bad boy.png" alt="Cartaz de Os Bad Boys">
             <h3>Os Bad Boys (1995, ação e comédia)</h3>
             <p class="sinopse">Mike Lowrey e Marcus Burnett são detetives de Miami, amigos e muito diferentes: um é mulherengo e arrojado, o outro é pai de família e cauteloso. Quando uma enorme quantidade de heroína desaparece da própria delegacia, eles têm poucos dias para recuperá-la antes que a polícia seja fechada. Tudo se complica quando a única testemunha do crime só confia em Mike, e Marcus precisa se passar por ele.</p>
-            <a class="botao" href="assentos.html">Ver horários</a>
+            <a class="botao" href="assentos.html" onclick="escolherFilme('Os Bad Boys')">Ver horários</a>
         </article>
         <h2> Especial de Natal</h2>
         <article class="cartao-filme">
             <img class="cartaz" src="filmes.png/natal.png" alt="Cartaz de Esqueceram de Mim">
             <h3>Esqueceram de Mim (1990, comédia familiar)</h3>
             <p class="sinopse">Na correria para viajar no Natal, a família McCallister esquece em casa o pequeno Kevin, de 8 anos. Depois do susto inicial, ele curte a liberdade, mas logo percebe que dois ladrões estão rondando a vizinhança e querem invadir a casa. Sozinho, Kevin monta uma série de armadilhas criativas para defender seu lar, e aprende o valor da família.</p>
-            <a class="botao" href="assentos.html">Ver horários</a>
+            <a class="botao" href="assentos.html" onclick="escolherFilme('Esqueceram de Mim')">Ver horários</a>
         </article>
     </div>
     
@@ -78,5 +76,7 @@
     <a href="#">Redes sociais</a> |
     <span>F I M</span>
   </footer>
+
+  <script src="escolher-filme.js"></script>
 </body>
 </html>
