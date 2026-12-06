@@ -5,7 +5,7 @@ function escolherFilme(nome) {
     localStorage.setItem("filme", nome);
 }
 
-// Roda quando troca a sede no index.html
+// troca a sede 
 function escolherSede() {
     let sede = document.getElementById("sede");
     localStorage.setItem("sede", sede.options[sede.selectedIndex].text);

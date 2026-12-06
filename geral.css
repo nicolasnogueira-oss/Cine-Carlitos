@@ -41,9 +41,21 @@ header {
     list-style: none;
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 20px;
-    flex-wrap: wrap;
+    min-height: 72px;
+    position: relative;
+}
+
+/* logo sempre no meio da barra */
+.navbar li:nth-child(3) {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* botão Entrar vai para a direita */
+.navbar li:last-child {
+    margin-left: auto;
 }
 
 .navbar a {
@@ -725,6 +737,7 @@ tbody td:last-child {
 .area-compra {
     display: flex;
     gap: 30px;
+    margin-bottom: 40px;
 }
 
 .area-assentos {
@@ -733,8 +746,12 @@ tbody td:last-child {
 
 .carrinho {
     width: 280px;
-    border: 1px solid var(--cinza-pelicula);
+    background-color: var(--papel-envelhecido);
+    border: 2px solid var(--cinza-pelicula);
+    border-top: 5px solid var(--vermelho-veludo);
+    border-radius: 8px;
     padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .carrinho select {
