@@ -1,40 +1,49 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cine Carlitos</title>
-    <link rel="stylesheet" href="geral.css">
-    <link rel="stylesheet" href="">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cine Carlitos | Entrar</title>
+  <link rel="stylesheet" href="geral.css">
 </head>
 <body>
-    <body>
   <header>
     <nav class="navbar">
-        <ul>
-           <li><a href="filmes.html">Filmes</a></li>
-           <li><a href="snackbar.html">Snack Bar</a></li>
-           <li><a href="index.html" class="logo">CINE CARLITOS</a></li> 
-           <li><input class="pesquisa" type="search" placeholder="Buscar"></li>
-           <li><a class="botao" href="login.html">Entrar</a></li>
-          
-        </ul>
+      <ul>
+        <li><a href="filmes.html">Filmes</a></li>
+        <li><a href="snackbar.html">Snack Bar</a></li>
+        <li><a class="logo" href="index.html">CINE CARLITOS</a></li>
+        <li><input class="pesquisa" type="search" placeholder="Buscar" aria-label="Buscar filmes"></li>
+        <li><a class="botao" href="login.html" aria-current="page">Entrar</a></li>
+      </ul>
     </nav>
     <div class="ofertas">Cada sessão, um clássico</div>
   </header>
 
   <main>
-    <div class="login"><h1>Entre com a sua conta</h1></div>
-    <form action="/login.entrar" method="post"></form>
-        <fieldset>
-            <label for="email">Digite seu email</label>
-            <input type="email" name="email" id="email">
+    <div class="login">
+      <h1>Entre com a sua conta</h1>
+    </div>
 
+    <form action="/login" method="post">
+      <fieldset>
+        <legend>Dados de acesso</legend>
 
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required placeholder="Digite seu e-mail">
 
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" required minlength="6" placeholder="Sua senha">
 
-        /fieldset>
-    
+        <button type="submit" class="botao">Entrar</button>
+        <button type="reset">Apagar</button>
+      </fieldset>
+    </form>
+
+    <div class="botao-cadastro">
+      <p>Não tem conta?</p>
+      <a href="cadastro.html">Cadastre-se aqui</a>
+    </div>
   </main>
 
   <footer class="rodape">
@@ -43,10 +52,5 @@
     <a href="#">Redes sociais</a> |
     <span>F I M</span>
   </footer>
-
-
-
-
-    
 </body>
 </html>
