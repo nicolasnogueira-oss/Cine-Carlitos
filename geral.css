@@ -24,11 +24,11 @@ body {
     min-height: 100vh;
 }
 
-/* header e navebar */
+/* header e navbar */
 header {
     background-color: var(--preto-carvao);
     color: var(--papel-envelhecido);
-    border-bottom: 2px solid var(--cinza-pelicula);
+    border-bottom: 3px solid var(--vermelho-veludo);
 }
 
 .navbar {
@@ -132,11 +132,35 @@ main {
     padding: 40px 24px;
 }
 
+main h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 32px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--preto-carvao);
+}
+
+main section {
+    margin-bottom: 40px;
+}
+
+main h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+    color: var(--preto-carvao);
+}
+
 /* footer */
 .rodape {
     background-color: var(--preto-carvao);
     color: var(--papel-envelhecido);
-    border-top: 2px solid var(--cinza-pelicula);
+    border-top: 3px solid var(--vermelho-veludo);
     padding: 18px 24px;
     display: flex;
     align-items: center;
@@ -167,56 +191,98 @@ main {
     margin-left: auto;
 }
 
-/*  ==snackk bar== */
-
-main h1 {
-    font-family: 'Anton', sans-serif;
-    font-size: 2.5rem;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    text-align: center;
-    margin-bottom: 32px;
-    padding-bottom: 12px;
-    border-bottom: 2px solid var(--preto-carvao);
-}
-
-main section {
-    margin-bottom: 40px;
-}
-
-main h2 {
-    font-family: 'Oswald', sans-serif;
-    font-size: 1.5rem;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    margin-bottom: 16px;
+/* ==escolher sede (index)== */
+main section select {
+    background-color: var(--papel-envelhecido);
     color: var(--preto-carvao);
+    font-family: 'Oswald', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 12px 18px;
+    border: 2px solid var(--preto-carvao);
+    border-left: 6px solid var(--vermelho-veludo);
+    border-radius: 6px;
+    min-width: 280px;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-/* combos */
-.item-snack {
+main section select:hover,
+main section select:focus {
+    border-color: var(--vermelho-veludo);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* ==login== */
+main form {
+    max-width: 440px;
+    margin: 24px auto;
     background-color: var(--papel-envelhecido);
     border: 1px solid var(--cinza-pelicula);
-    border-left: 5px solid var(--vermelho-veludo);
-    padding: 18px 20px;
-    margin-bottom: 16px;
+    border-top: 5px solid var(--vermelho-veludo);
+    border-radius: 8px;
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
 }
 
-.item-snack h3 {
+main form label {
     font-family: 'Oswald', sans-serif;
-    font-size: 1.25rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    margin-bottom: 6px;
+    font-size: 0.95rem;
     color: var(--preto-carvao);
 }
 
-.item-snack p {
+main form input[type="text"],
+main form input[type="email"],
+main form input[type="password"] {
+    width: 100%;
+    background-color: var(--papel-envelhecido);
+    color: var(--preto-carvao);
+    border: 1.5px solid var(--cinza-pelicula);
+    border-radius: 5px;
+    padding: 11px 14px;
     font-family: 'Lora', serif;
-    font-size: 1rem;
-    color: var(--preto-carvao);
+    font-size: 0.98rem;
+    outline: none;
+    transition: border-color 0.25s ease;
 }
 
+main form input:focus {
+    border-color: var(--vermelho-veludo);
+}
+
+main form button,
+main form input[type="submit"],
+main form .botao {
+    background-color: var(--vermelho-veludo);
+    color: var(--papel-envelhecido);
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 1rem;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 6px;
+    transition: background-color 0.25s ease;
+}
+
+main form button:hover,
+main form input[type="submit"]:hover,
+main form .botao:hover {
+    background-color: var(--vermelho-hover);
+}
+
+/* ==snack bar== */
 .item-snack {
     background-color: var(--papel-envelhecido);
     border: 1px solid var(--cinza-pelicula);
@@ -308,14 +374,27 @@ tbody td:last-child {
     color: var(--vermelho-veludo);
     font-size: 1.05rem;
 }
+
 /* ==lista de filmes== */
-lista-filmes h1 {
+.lista-filmes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.lista-filmes h1,
+.lista-filmes h2 {
+    width: 100%;
+}
+
+.lista-filmes h1 {
     font-family: 'Anton', sans-serif;
     font-size: 2.5rem;
     text-transform: uppercase;
     letter-spacing: 3px;
     text-align: center;
-    margin-bottom: 36px;
+    margin-bottom: 12px;
     padding-bottom: 12px;
     border-bottom: 2px solid var(--preto-carvao);
 }
@@ -329,57 +408,72 @@ lista-filmes h1 {
     background-color: var(--preto-carvao);
     color: var(--papel-envelhecido);
     padding: 8px 16px;
-    margin: 40px 0 24px 0;
+    margin: 24px 0 8px 0;
     border-top: 3px dashed var(--cinza-pelicula);
     border-bottom: 3px dashed var(--cinza-pelicula);
 }
 
-/* cartao do filme */
+/* cartao do filme em linha */
 .cartao-filme {
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    grid-template-rows: auto 1fr auto;
-    column-gap: 24px;
-    row-gap: 12px;
+    flex: 1 1 240px;
+    max-width: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
     background-color: var(--papel-envelhecido);
     border: 1px solid var(--cinza-pelicula);
     border-left: 5px solid var(--preto-carvao);
+    border-radius: 8px;
     padding: 20px;
-    margin-bottom: 24px;
-    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+    transition: background-color 0.3s ease, border-color 0.3s ease, padding-bottom 0.35s ease;
 }
 
-/* efeito do cartaz*/
+/* efeito do cartaz - mantem o tamanho e proporcao originais */
 .cartao-filme .cartaz {
-    grid-row: 1 / 4;
-    width: 100%;
+    width: 200px;
     height: 290px;
     object-fit: cover;
     border: 1px solid var(--cinza-pelicula);
+    border-radius: 6px;
+    margin-bottom: 14px;
     filter: grayscale(100%) contrast(1.1);
     transition: filter 0.35s ease;
 }
 
 .cartao-filme h3 {
     font-family: 'Oswald', sans-serif;
-    font-size: 1.4rem;
+    font-size: 1.25rem;
     text-transform: uppercase;
     letter-spacing: 1px;
     color: var(--preto-carvao);
+    margin-bottom: 10px;
     transition: color 0.25s ease;
 }
 
+/* sinopse arredondada, escondida e abre abaixo da foto ao passar o mouse */
 .cartao-filme .sinopse {
+    order: 3;
+    width: 200px;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    margin-top: 0;
+    padding: 0 12px;
+    background-color: rgba(244, 239, 227, 0.1);
+    border: 1px solid transparent;
+    border-radius: 10px;
     font-family: 'Lora', serif;
-    font-size: 0.98rem;
-    line-height: 1.6;
-    color: var(--preto-carvao);
-    transition: color 0.25s ease;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    text-align: left;
+    color: var(--papel-envelhecido);
+    transition: max-height 0.45s ease, opacity 0.35s ease, margin-top 0.35s ease, padding 0.35s ease;
 }
 
 .cartao-filme .botao {
-    justify-self: start;
-    align-self: end;
+    order: 4;
+    margin-top: 14px;
     background-color: var(--vermelho-veludo);
     color: var(--papel-envelhecido);
     font-family: 'Oswald', sans-serif;
@@ -388,6 +482,7 @@ lista-filmes h1 {
     font-size: 0.95rem;
     text-decoration: none;
     padding: 10px 20px;
+    border-radius: 4px;
     transition: background-color 0.25s ease;
 }
 
@@ -395,38 +490,32 @@ lista-filmes h1 {
     background-color: var(--vermelho-hover);
 }
 
-/* interaçao */
+/* interacao ao passar o mouse */
 .cartao-filme:hover {
     background-color: var(--preto-carvao);
     border-color: var(--preto-carvao);
     border-left-color: var(--vermelho-veludo);
-    transform: grid(6px);
+    padding-bottom: 28px;
 }
 
-/* mudança do cartaz */
 .cartao-filme:hover .cartaz {
     filter: grayscale(0%) contrast(1);
 }
 
-.cartao-filme:hover h3,
-.cartao-filme:hover .sinopse {
+.cartao-filme:hover h3 {
     color: var(--papel-envelhecido);
 }
 
-/* ==assentos== */
-
-main h1 {
-    font-family: 'Anton', sans-serif;
-    font-size: 2.4rem;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    text-align: center;
-    margin-bottom: 24px;
-    padding-bottom: 12px;
-    border-bottom: 2px solid var(--preto-carvao);
+.cartao-filme:hover .sinopse {
+    max-height: 360px;
+    opacity: 1;
+    margin-top: 12px;
+    padding: 12px;
+    border-color: var(--cinza-pelicula);
 }
 
-/* sessão */
+
+/* ==assentos== */
 .resumo {
     display: flex;
     flex-wrap: wrap;
@@ -459,7 +548,7 @@ main h1 {
     border-radius: 20px;
 }
 
-/* mapa de cadeiras*/
+/* mapa de cadeiras */
 .mapa-dos-assentos {
     display: flex;
     flex-direction: column;
@@ -530,6 +619,12 @@ main h1 {
     cursor: pointer;
 }
 
+.assento.selecionado {
+    background-color: var(--preto-carvao);
+    border: 1.5px solid var(--preto-carvao);
+    color: var(--papel-envelhecido);
+    cursor: pointer;
+}
 
 /* legenda */
 .legenda {
@@ -622,4 +717,10 @@ main h1 {
 
 .acoes .botao:hover {
     background-color: var(--vermelho-hover);
+}
+
+@media (max-width: 768px) {
+    .lista-filmes {
+        grid-template-columns: 1fr;
+    }
 }
