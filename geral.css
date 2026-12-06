@@ -167,7 +167,7 @@ main {
     margin-left: auto;
 }
 
-/*  snackk bar */
+/*  ==snackk bar== */
 
 main h1 {
     font-family: 'Anton', sans-serif;
@@ -217,7 +217,46 @@ main h2 {
     color: var(--preto-carvao);
 }
 
-/* tabela de preços */
+.item-snack {
+    background-color: var(--papel-envelhecido);
+    border: 1px solid var(--cinza-pelicula);
+    border-left: 5px solid var(--vermelho-veludo);
+    padding: 18px 20px;
+    margin-bottom: 16px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+.item-snack h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    color: var(--preto-carvao);
+    transition: color 0.25s ease;
+}
+
+.item-snack p {
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    color: var(--preto-carvao);
+    transition: color 0.25s ease;
+}
+
+.item-snack:hover {
+    background-color: var(--preto-carvao);
+    border-color: var(--preto-carvao);
+    border-left-color: var(--vermelho-veludo);
+    transform: translateX(6px);
+}
+
+.item-snack:hover h3,
+.item-snack:hover p {
+    color: var(--papel-envelhecido);
+}
+
+/* =tabela de preços= */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -268,4 +307,319 @@ tbody td:last-child {
     font-weight: 600;
     color: var(--vermelho-veludo);
     font-size: 1.05rem;
+}
+/* ==lista de filmes== */
+lista-filmes h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 36px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--preto-carvao);
+}
+
+/* subtitulos */
+.lista-filmes h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background-color: var(--preto-carvao);
+    color: var(--papel-envelhecido);
+    padding: 8px 16px;
+    margin: 40px 0 24px 0;
+    border-top: 3px dashed var(--cinza-pelicula);
+    border-bottom: 3px dashed var(--cinza-pelicula);
+}
+
+/* cartao do filme */
+.cartao-filme {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto;
+    column-gap: 24px;
+    row-gap: 12px;
+    background-color: var(--papel-envelhecido);
+    border: 1px solid var(--cinza-pelicula);
+    border-left: 5px solid var(--preto-carvao);
+    padding: 20px;
+    margin-bottom: 24px;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+/* efeito do cartaz*/
+.cartao-filme .cartaz {
+    grid-row: 1 / 4;
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    border: 1px solid var(--cinza-pelicula);
+    filter: grayscale(100%) contrast(1.1);
+    transition: filter 0.35s ease;
+}
+
+.cartao-filme h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--preto-carvao);
+    transition: color 0.25s ease;
+}
+
+.cartao-filme .sinopse {
+    font-family: 'Lora', serif;
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: var(--preto-carvao);
+    transition: color 0.25s ease;
+}
+
+.cartao-filme .botao {
+    justify-self: start;
+    align-self: end;
+    background-color: var(--vermelho-veludo);
+    color: var(--papel-envelhecido);
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    padding: 10px 20px;
+    transition: background-color 0.25s ease;
+}
+
+.cartao-filme .botao:hover {
+    background-color: var(--vermelho-hover);
+}
+
+/* interaçao */
+.cartao-filme:hover {
+    background-color: var(--preto-carvao);
+    border-color: var(--preto-carvao);
+    border-left-color: var(--vermelho-veludo);
+    transform: grid(6px);
+}
+
+/* mudança do cartaz */
+.cartao-filme:hover .cartaz {
+    filter: grayscale(0%) contrast(1);
+}
+
+.cartao-filme:hover h3,
+.cartao-filme:hover .sinopse {
+    color: var(--papel-envelhecido);
+}
+
+/* ==assentos== */
+
+main h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.4rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--preto-carvao);
+}
+
+/* sessão */
+.resumo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px 24px;
+    background-color: var(--papel-envelhecido);
+    border: 1px solid var(--cinza-pelicula);
+    padding: 16px 20px;
+    margin-bottom: 32px;
+    font-size: 0.98rem;
+}
+
+.resumo strong {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* tela */
+.tela {
+    max-width: 680px;
+    margin: 0 auto 32px auto;
+    background-color: var(--preto-carvao);
+    color: var(--papel-envelhecido);
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 6px;
+    text-align: center;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+/* mapa de cadeiras*/
+.mapa-dos-assentos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.fileira {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.letra {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    width: 24px;
+    text-align: center;
+    color: var(--preto-carvao);
+}
+
+/* corredores */
+.corredor {
+    display: inline-block;
+    width: 28px;
+}
+
+/* estilo das cadeiras */
+.assento {
+    width: 34px;
+    height: 32px;
+    border-radius: 5px 5px 2px 2px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+/* cadeiras */
+.assento.livre {
+    background-color: var(--papel-envelhecido);
+    border: 1.5px solid var(--cinza-pelicula);
+    color: var(--preto-carvao);
+    cursor: pointer;
+}
+
+.assento.livre:hover {
+    border-color: var(--vermelho-veludo);
+    transform: translateY(-2px);
+}
+
+.assento.ocupado {
+    background-color: var(--cinza-pelicula);
+    border: 1.5px solid var(--cinza-pelicula);
+    color: var(--papel-envelhecido);
+    cursor: not-allowed;
+}
+
+.assento.escolhido {
+    background-color: var(--vermelho-veludo);
+    border: 1.5px solid var(--vermelho-veludo);
+    color: var(--papel-envelhecido);
+    cursor: pointer;
+}
+
+
+/* legenda */
+.legenda {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 32px;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.legenda > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legenda .assento {
+    width: 22px;
+    height: 22px;
+    cursor: default;
+    transform: none;
+}
+
+/* resumo da compra */
+.ingresso {
+    max-width: 680px;
+    margin: 0 auto 24px auto;
+    background-color: var(--papel-envelhecido);
+    border: 2px dashed var(--cinza-pelicula);
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#total {
+    color: var(--vermelho-veludo);
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+/* botoes */
+.acoes {
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.acoes a:first-child {
+    background-color: transparent;
+    color: var(--preto-carvao);
+    border: 1px solid var(--cinza-pelicula);
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    padding: 8px 20px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.acoes a:first-child:hover {
+    background-color: var(--preto-carvao);
+    color: var(--papel-envelhecido);
+}
+
+.acoes .botao {
+    background-color: var(--vermelho-veludo);
+    color: var(--papel-envelhecido);
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    padding: 9px 24px;
+    transition: background-color 0.25s ease;
+}
+
+.acoes .botao:hover {
+    background-color: var(--vermelho-hover);
 }
