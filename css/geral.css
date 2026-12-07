@@ -4,6 +4,15 @@
     --cinza-pelicula: #8C8C84;
     --vermelho-veludo: #873330;
     --vermelho-hover: #692523;
+    --cinza-escuro: #5F5F58;
+    --sombra: rgba(0, 0, 0, 0.12);
+    --pontilhado: rgba(26, 26, 26, 0.06);
+    --cinza-transparente: rgba(140, 140, 132, 0.15);
+    --papel-transparente: rgba(244, 239, 227, 0.1);
+
+    --fonte-titulo: 'Anton', sans-serif;
+    --fonte-destaque: 'Oswald', sans-serif;
+    --fonte-texto: 'Lora', Georgia, serif;
 }
 
 /* reset e estrutura geral */
@@ -15,10 +24,10 @@
 
 body {
     background-color: var(--papel-envelhecido);
-    background-image: radial-gradient(rgba(26, 26, 26, 0.06) 1px, transparent 0);
+    background-image: radial-gradient(var(--pontilhado) 1px, transparent 0);
     background-size: 16px 16px;
     color: var(--preto-carvao);
-    font-family: 'Lora', Georgia, serif;
+    font-family: var(--fonte-texto);
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -59,7 +68,7 @@ header {
 }
 
 .navbar a {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1px;
     font-size: 1.05rem;
@@ -78,7 +87,7 @@ header {
     align-items: center;
     gap: 12px;
     padding: 4px 16px;
-    font-family: 'Anton', sans-serif;
+    font-family: var(--fonte-titulo);
     font-size: 2rem;
     font-weight: 400;
     line-height: 0.95;
@@ -100,7 +109,7 @@ header {
 
 .navbar .logo .desde {
     display: block;
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 0.6rem;
     letter-spacing: 4px;
     -webkit-text-stroke: 0;
@@ -110,7 +119,7 @@ header {
 .navbar .botao {
     background-color: var(--vermelho-veludo);
     color: var(--papel-envelhecido);
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1.2px;
     font-size: 0.95rem;
@@ -131,7 +140,7 @@ header {
     border-top: 1px solid var(--cinza-pelicula);
     padding: 8px 16px;
     text-align: center;
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     letter-spacing: 2px;
     text-transform: uppercase;
     font-size: 0.9rem;
@@ -147,7 +156,7 @@ main {
 }
 
 main h1 {
-    font-family: 'Anton', sans-serif;
+    font-family: var(--fonte-titulo);
     font-size: 2.5rem;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -162,7 +171,7 @@ main section {
 }
 
 main h2 {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 1.5rem;
     text-transform: uppercase;
     letter-spacing: 1.5px;
@@ -180,7 +189,7 @@ main h2 {
     align-items: center;
     justify-content: center;
     gap: 14px;
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 0.95rem;
     letter-spacing: 1px;
 }
@@ -197,7 +206,7 @@ main h2 {
 }
 
 .rodape span {
-    font-family: 'Anton', sans-serif;
+    font-family: var(--fonte-titulo);
     letter-spacing: 4px;
     padding: 4px 14px;
     border: 1px solid var(--papel-envelhecido);
@@ -209,7 +218,7 @@ main h2 {
 main section select {
     background-color: var(--papel-envelhecido);
     color: var(--preto-carvao);
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 1rem;
     letter-spacing: 0.8px;
     text-transform: uppercase;
@@ -226,7 +235,7 @@ main section select {
 main section select:hover,
 main section select:focus {
     border-color: var(--vermelho-veludo);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 4px 12px var(--sombra);
 }
 
 /* ==login== */
@@ -241,11 +250,11 @@ main form {
     display: flex;
     flex-direction: column;
     gap: 16px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 6px 18px var(--sombra);
 }
 
 main form label {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1px;
     font-size: 0.95rem;
@@ -263,7 +272,7 @@ main form textarea {
     border: 1.5px solid var(--cinza-pelicula);
     border-radius: 5px;
     padding: 11px 14px;
-    font-family: 'Lora', serif;
+    font-family: var(--fonte-texto);
     font-size: 0.98rem;
     outline: none;
     transition: border-color 0.25s ease;
@@ -302,7 +311,7 @@ main form input[type="submit"],
 main form .botao {
     background-color: var(--vermelho-veludo);
     color: var(--papel-envelhecido);
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1.5px;
     font-size: 1rem;
@@ -333,8 +342,8 @@ main form .botao:hover {
     transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
 }
 
-.item-snack h3 {
-    font-family: 'Oswald', sans-serif;
+.item-snack dt {
+    font-family: var(--fonte-destaque);
     font-size: 1.25rem;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -343,8 +352,8 @@ main form .botao:hover {
     transition: color 0.25s ease;
 }
 
-.item-snack p {
-    font-family: 'Lora', serif;
+.item-snack dd {
+    font-family: var(--fonte-texto);
     font-size: 1rem;
     color: var(--preto-carvao);
     transition: color 0.25s ease;
@@ -357,8 +366,8 @@ main form .botao:hover {
     transform: translateX(6px);
 }
 
-.item-snack:hover h3,
-.item-snack:hover p {
+.item-snack:hover dt,
+.item-snack:hover dd {
     color: var(--papel-envelhecido);
 }
 
@@ -371,11 +380,11 @@ table {
 }
 
 caption {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1px;
     font-size: 0.95rem;
-    color: var(--cinza-pelicula);
+    color: var(--cinza-escuro);
     text-align: left;
     margin-bottom: 8px;
 }
@@ -392,24 +401,24 @@ th, td {
 }
 
 thead th {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1px;
     font-weight: 600;
 }
 
 tbody th {
-    font-family: 'Lora', serif;
+    font-family: var(--fonte-texto);
     font-weight: 600;
 }
 
 tbody tr:hover {
-    background-color: rgba(140, 140, 132, 0.15);
+    background-color: var(--cinza-transparente);
 }
 
 /* coluna de valores */
 tbody td:last-child {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-weight: 600;
     color: var(--vermelho-veludo);
     font-size: 1.05rem;
@@ -430,7 +439,7 @@ tbody td:last-child {
 }
 
 .lista-filmes h1 {
-    font-family: 'Anton', sans-serif;
+    font-family: var(--fonte-titulo);
     font-size: 2.5rem;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -442,7 +451,7 @@ tbody td:last-child {
 
 /* subtitulos */
 .lista-filmes h2 {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 1.5rem;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -483,7 +492,7 @@ tbody td:last-child {
 }
 
 .cartao-filme h3 {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 1.25rem;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -501,10 +510,10 @@ tbody td:last-child {
     overflow: hidden;
     margin-top: 0;
     padding: 0 12px;
-    background-color: rgba(244, 239, 227, 0.1);
+    background-color: var(--papel-transparente);
     border: 1px solid transparent;
     border-radius: 10px;
-    font-family: 'Lora', serif;
+    font-family: var(--fonte-texto);
     font-size: 0.88rem;
     line-height: 1.5;
     text-align: left;
@@ -517,7 +526,7 @@ tbody td:last-child {
     margin-top: 14px;
     background-color: var(--vermelho-veludo);
     color: var(--papel-envelhecido);
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1.2px;
     font-size: 0.95rem;
@@ -570,7 +579,7 @@ tbody td:last-child {
 }
 
 .resumo strong {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 0.8px;
 }
@@ -581,7 +590,7 @@ tbody td:last-child {
     margin: 0 auto 32px auto;
     background-color: var(--preto-carvao);
     color: var(--papel-envelhecido);
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 1.1rem;
     letter-spacing: 6px;
     text-align: center;
@@ -607,7 +616,7 @@ tbody td:last-child {
 }
 
 .letra {
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-weight: 600;
     width: 24px;
     text-align: center;
@@ -625,7 +634,7 @@ tbody td:last-child {
     width: 34px;
     height: 32px;
     border-radius: 5px 5px 2px 2px;
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 0.85rem;
     display: inline-flex;
     align-items: center;
@@ -647,8 +656,8 @@ tbody td:last-child {
 }
 
 .assento.ocupado {
-    background-color: var(--cinza-pelicula);
-    border: 1.5px solid var(--cinza-pelicula);
+    background-color: var(--cinza-escuro);
+    border: 1.5px solid var(--cinza-escuro);
     color: var(--papel-envelhecido);
     cursor: not-allowed;
 }
@@ -674,7 +683,7 @@ tbody td:last-child {
     align-items: center;
     gap: 28px;
     margin-bottom: 32px;
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     font-size: 0.9rem;
     letter-spacing: 1px;
@@ -705,7 +714,7 @@ tbody td:last-child {
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     font-size: 1.1rem;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -730,7 +739,7 @@ tbody td:last-child {
     background-color: transparent;
     color: var(--preto-carvao);
     border: 1px solid var(--cinza-pelicula);
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1.2px;
     font-size: 0.95rem;
@@ -747,7 +756,7 @@ tbody td:last-child {
 .acoes .botao {
     background-color: var(--vermelho-veludo);
     color: var(--papel-envelhecido);
-    font-family: 'Oswald', sans-serif;
+    font-family: var(--fonte-destaque);
     text-transform: uppercase;
     letter-spacing: 1.2px;
     font-size: 0.95rem;
@@ -778,7 +787,7 @@ tbody td:last-child {
     border-top: 5px solid var(--vermelho-veludo);
     border-radius: 8px;
     padding: 20px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px var(--sombra);
 }
 
 .carrinho select {

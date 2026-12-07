@@ -1,5 +1,7 @@
 // Página de assentos
 
+const assentos = document.querySelectorAll(".mapa-dos-assentos .assento.livre");
+const botaoContinuar = document.getElementById("continuar");
 let total = 0;
 
 // Mostra lá em cima o filme e a sede que foram escolhidos antes
@@ -14,7 +16,8 @@ if (sede) {
 }
 
 // Roda quando clica em um assento
-function escolher(botao, assento) {
+function escolher(evento) {
+    let botao = evento.target;
     botao.classList.remove("livre");
     botao.classList.add("escolhido");
     botao.disabled = true;
@@ -27,7 +30,7 @@ function escolher(botao, assento) {
 
     total = total + preco;
 
-    document.getElementById("lista-ingressos").innerHTML += "<li>" + assento + " - " + tipo + " - R$ " + preco + "</li>";
+    document.getElementById("lista-ingressos").innerHTML += "<li>" + botao.dataset.assento + " - " + tipo + " - R$ " + preco + "</li>";
     document.getElementById("total").textContent = "R$ " + total;
 }
 
@@ -41,3 +44,9 @@ function continuar() {
     alert("Compra confirmada! Total: R$ " + total + "\nOs alimentos do Snack Bar são comprados na hora da sessão.");
     window.location.href = "index.html";
 }
+
+// Liga os cliques às funções
+assentos.forEach(function (botao) {
+    botao.addEventListener("click", escolher);
+});
+botaoContinuar.addEventListener("click", continuar);

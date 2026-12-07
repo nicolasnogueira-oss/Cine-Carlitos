@@ -1,12 +1,18 @@
 // Usado no index.html e no filmes.html
 
-// Roda quando clica em "Ver horários" de um filme
-function escolherFilme(nome) {
-    localStorage.setItem("filme", nome);
-}
+const botoesFilme = document.querySelectorAll(".cartao-filme .botao");
+const selectSede = document.getElementById("sede");
 
-// troca a sede 
-function escolherSede() {
-    let sede = document.getElementById("sede");
-    localStorage.setItem("sede", sede.options[sede.selectedIndex].text);
+// Clique em "Ver horários": guarda o nome do filme
+botoesFilme.forEach(function (botao) {
+    botao.addEventListener("click", function () {
+        localStorage.setItem("filme", botao.dataset.filme);
+    });
+});
+
+// Troca a sede (o select só existe no index)
+if (selectSede) {
+    selectSede.addEventListener("change", function () {
+        localStorage.setItem("sede", selectSede.options[selectSede.selectedIndex].text);
+    });
 }

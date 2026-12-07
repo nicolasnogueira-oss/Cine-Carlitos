@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cine Carlitos | Cadastro</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Lora&family=Oswald&display=swap">
   <link rel="stylesheet" href="css/geral.css">
 </head>
 <body>
@@ -35,7 +36,7 @@
         <span class="erro" id="erro-email"></span>
 
         <label for="telefone">Telefone:</label>
-        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+        <input type="tel" id="telefone" name="telefone" pattern="\(\d{2}\) \d{4,5}-\d{4}" title="Use o formato (84) 99999-9999" placeholder="(00) 00000-0000">
         <br>
         <label for="senha">Senha:</label>
         <input type="password" id="senha" name="senha" required minlength="6" placeholder="Mínimo de 6 caracteres">
