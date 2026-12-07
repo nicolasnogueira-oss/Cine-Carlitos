@@ -417,14 +417,15 @@ tbody td:last-child {
 
 /* ==lista de filmes== */
 .lista-filmes {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    justify-items: center;
     gap: 24px;
 }
 
 .lista-filmes h1,
 .lista-filmes h2 {
+    grid-column: 1 / -1;
     width: 100%;
 }
 
@@ -455,7 +456,7 @@ tbody td:last-child {
 
 /* cartao do filme em linha */
 .cartao-filme {
-    flex: 1 1 240px;
+    width: 100%;
     max-width: 270px;
     display: flex;
     flex-direction: column;
@@ -805,8 +806,54 @@ tbody td:last-child {
     font-weight: bold;
 }
 
+/* tablet e celular */
 @media (max-width: 768px) {
+    /* menu: logo em cima, links embaixo */
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar li:nth-child(3) {
+        position: static;
+        transform: none;
+        order: -1;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar li:last-child {
+        margin-left: 0;
+    }
+
+    /* carrinho vai para baixo do mapa */
+    .area-compra {
+        flex-direction: column;
+    }
+
+    .carrinho {
+        width: 100%;
+    }
+}
+
+/* celular */
+@media (max-width: 480px) {
     .lista-filmes {
         grid-template-columns: 1fr;
+    }
+
+    /* assentos menores para a fileira caber na tela */
+    .fileira {
+        gap: 3px;
+    }
+
+    .corredor {
+        width: 10px;
+    }
+
+    .assento {
+        width: 20px;
+        height: 22px;
+        font-size: 0.65rem;
     }
 }
