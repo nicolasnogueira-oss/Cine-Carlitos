@@ -254,7 +254,9 @@ main form label {
 
 main form input[type="text"],
 main form input[type="email"],
-main form input[type="password"] {
+main form input[type="tel"],
+main form input[type="password"],
+main form textarea {
     width: 100%;
     background-color: var(--papel-envelhecido);
     color: var(--preto-carvao);
@@ -267,8 +269,32 @@ main form input[type="password"] {
     transition: border-color 0.25s ease;
 }
 
-main form input:focus {
+main form input:focus,
+main form textarea:focus {
     border-color: var(--vermelho-veludo);
+}
+
+/* campo que o navegador acha errado, depois de digitar algo */
+main form input:not(:placeholder-shown):invalid {
+    border-color: var(--vermelho-veludo);
+}
+
+/* mensagem de erro embaixo do campo */
+.erro {
+    color: var(--vermelho-veludo);
+    font-size: 0.85rem;
+}
+
+/* classe que o JS coloca no campo com erro */
+.campo-erro {
+    border: 2px solid var(--vermelho-veludo) !important;
+}
+
+/* mensagem de sucesso */
+.mensagem {
+    color: var(--preto-carvao);
+    font-weight: bold;
+    text-align: center;
 }
 
 main form button,
